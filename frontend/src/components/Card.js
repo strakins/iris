@@ -68,7 +68,7 @@ export function Badge({ label, color, tone }) {
       borderRadius: radius.pill,
       padding: '3px 10px',
       fontSize: 11,
-      fontWeight: 700,
+      fontWeight: 600,
       letterSpacing: '0.02em',
       textTransform: 'capitalize',
       whiteSpace: 'nowrap',

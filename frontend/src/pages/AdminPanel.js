@@ -99,7 +99,7 @@ export default function AdminPanel() {
             </Card>
 
             <Card padding={20}>
-              <div style={st.panelHead}><h2 style={st.panelTitle}>Continuity & handoff</h2></div>
+              <div style={st.panelHead}><h2 style={st.panelTitle}>Continuity & Handoff</h2></div>
               <StatLine label="Re-opened cases" value={impact.care.reopened} hint="advice did not help" />
               <StatLine label="Open callback promises" value={impact.calls.handoffsOpen} hint="clinician must clear" />
               <StatLine label="Callbacks completed" value={impact.calls.handoffsDone} />
@@ -137,7 +137,7 @@ export default function AdminPanel() {
       <div style={st.grid2}>
         <Card padding={20}>
           <div style={st.panelHead}>
-            <h2 style={st.panelTitle}>Waiting for approval</h2>
+            <h2 style={st.panelTitle}>Awaiting approval</h2>
             {pending.length > 0 && <span style={st.countChip}>{pending.length}</span>}
           </div>
 
